@@ -1,20 +1,20 @@
-# Ondara Catppuccin for Omarchy
+# Ondara Lavender Dusk for Omarchy
 
-The **Catppuccin** theme from [Ondara](https://github.com/tmac2k/ondara-gnome)
+[Ondara](https://github.com/tmac2k/ondara-gnome)'s take on **Catppuccin**
 (dark), with its wallpapers, for [Omarchy](https://omarchy.org).
 
-![Ondara Catppuccin](backgrounds/0-0_catppuccin-03-anime-landscape.jpg)
+![Ondara Lavender Dusk](backgrounds/0-0_catppuccin-03-anime-landscape.jpg)
 
 ## Install
 
 ```sh
-omarchy theme install https://github.com/tmac2k/omarchy-ondara-catppuccin-theme
+omarchy theme install https://github.com/tmac2k/omarchy-ondara-lavender-dusk-theme
 ```
 
 That installs the theme and switches to it. Switch back to it any time with:
 
 ```sh
-omarchy theme set ondara-catppuccin
+omarchy theme set ondara-lavender-dusk
 ```
 
 **Super + Ctrl + Space** steps through its wallpapers, and
@@ -26,5 +26,5 @@ Want all 33 Ondara themes? See
 ## License
 
 GPL-2.0-or-later. Built from
-[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.5.0,
+[ondara-themes](https://github.com/tmac2k/ondara-themes) 0.6.0,
 which credits the authors of the palettes it adapts.
